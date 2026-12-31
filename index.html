@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luna Mare Hotel - deniz manzarası, konforlu odalar ve unutulmaz bir tatil deneyimi.">
+  <title>Luna Mare Hotel | Denizle İç İçe Bir Tatil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Luna Mare ana sayfa"><span class="brand-mark">✦</span><span>LUNA MARE<small>HOTEL & RESORT</small></span></a>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="#about">Otelimiz</a>
+      <a href="#rooms">Odalar</a>
+      <a href="#experiences">Deneyimler</a>
+      <a href="#contact">İletişim</a>
+      <a class="nav-book" href="#reservation">Rezervasyon</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">EGE'NİN KIYISINDA SAKİN BİR KAÇIŞ</p>
+        <h1>Denizin ritminde<br><em>kendinizi bulun.</em></h1>
+        <p class="hero-copy">Güne tuzlu bir esintiyle başlayın, her anın tadını çıkarın.</p>
+        <a class="button button-light" href="#rooms">Konaklamayı keşfet <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span> MUĞLA · TÜRKİYE</div>
+      <div class="hero-count"><strong>01</strong><span> / 03</span></div>
+    </section>
+
+    <section class="booking-wrap" id="reservation">
+      <form class="booking-bar" id="bookingForm">
+        <label>GİRİŞ TARİHİ<input type="date" id="checkin" required></label>
+        <label>ÇIKIŞ TARİHİ<input type="date" id="checkout" required></label>
+        <label>MİSAFİR
+          <select id="guests"><option>1 kişi</option><option selected>2 kişi</option><option>3 kişi</option><option>4 kişi</option><option>5+ kişi</option></select>
+        </label>
+        <button class="button button-dark" type="submit">Müsaitlik sor <span>→</span></button>
+      </form>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="intro-image"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1100&q=85" alt="Havuz ve deniz manzaralı lüks otel"></div>
+      <div class="intro-text">
+        <p class="eyebrow">LUNA MARE'YE HOŞ GELDİNİZ</p>
+        <h2>Bir tatilden<br><em>daha fazlası.</em></h2>
+        <p class="muted">Doğanın dinginliğiyle modern konforun buluştuğu Luna Mare'de, kendinize ayırdığınız zamanın değerini yeniden keşfedin.</p>
+        <p class="muted">Özenle tasarlanmış yaşam alanları, yerel lezzetler ve gün batımına uzanan anlarla her konaklama size özel.</p>
+        <a class="text-link" href="#experiences">Otelimizi keşfedin <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="rooms-section section" id="rooms">
+      <div class="section-heading">
+        <div><p class="eyebrow">KONFORUN YENİ TANIMI</p><h2>Size özel <em>odalar.</em></h2></div>
+        <a class="text-link" href="#reservation">Tüm odaları keşfet ↗</a>
+      </div>
+      <div class="room-grid">
+        <article class="room-card">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" alt="Deniz manzaralı deluxe oda">
+          <div class="room-info"><div><p class="eyebrow">01 / DELUXE</p><h3>Deluxe Deniz Manzaralı</h3></div><span class="room-arrow">↗</span></div>
+          <p class="room-detail">2 kişi <span>·</span> Balkon <span>·</span> Deniz manzarası</p>
+        </article>
+        <article class="room-card">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85" alt="Modern suit oda">
+          <div class="room-info"><div><p class="eyebrow">02 / SUITE</p><h3>Junior Suite</h3></div><span class="room-arrow">↗</span></div>
+          <p class="room-detail">2-3 kişi <span>·</span> Oturma alanı <span>·</span> Geniş teras</p>
+        </article>
+        <article class="room-card">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Aile odası iç mekân">
+          <div class="room-info"><div><p class="eyebrow">03 / FAMILY</p><h3>Aile Odası</h3></div><span class="room-arrow">↗</span></div>
+          <p class="room-detail">4 kişi <span>·</span> İki yatak odası <span>·</span> Bahçe manzarası</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experiences">
+      <div class="experience-image"></div>
+      <div class="experience-content">
+        <p class="eyebrow light">YAVAŞLAYIN, ANIN TADINI ÇIKARIN</p>
+        <h2>Her anı<br><em>özel kılın.</em></h2>
+        <p>Güne havuz başında başlayın, Ege mutfağının taze lezzetlerini keşfedin ve akşamı yıldızların altında tamamlayın.</p>
+        <a class="button button-light" href="#contact">Deneyimleri keşfet <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="features section">
+      <div class="feature"><span>✧</span><h3>Özenli konfor</h3><p>Her ayrıntıda rahatınız için tasarlanmış alanlar.</p></div>
+      <div class="feature"><span>◌</span><h3>Ege lezzetleri</h3><p>Yerel ürünlerle hazırlanan taze ve mevsimsel tatlar.</p></div>
+      <div class="feature"><span>☼</span><h3>Unutulmaz anlar</h3><p>Deniz, güneş ve size özel küçük mutluluklar.</p></div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div><p class="eyebrow">BİZİMLE İLETİŞİME GEÇİN</p><h2>Bir sonraki güzel<br><em>anı planlayalım.</em></h2></div>
+      <div class="contact-details"><p class="muted">Konaklama, fiyat ve müsaitlik hakkında bilgi almak için bize ulaşın.</p><a href="tel:+902521234567">+90 252 123 45 67</a><a href="mailto:info@lunamarehotel.com">info@lunamarehotel.com</a><p class="muted">Muğla, Türkiye</p><a class="text-link" href="https://wa.me/902521234567" target="_blank" rel="noopener">WhatsApp'tan yazın ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">✦</span><span>LUNA MARE<small>HOTEL & RESORT</small></span></a><p>© <span id="year"></span> Luna Mare Hotel. Tüm hakları saklıdır.</p><a href="#top">Yukarı çık ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
